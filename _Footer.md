@@ -1,1 +1,1 @@
-With :heart: from [@retrozinndev](https://github.com/retrozinndev) and contributors.
+With :heart: from [@retrozinndev](https://github.com/retrozinndev) and contributors(no contributors at the moment bruh).
