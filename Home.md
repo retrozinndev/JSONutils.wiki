@@ -1,5 +1,3 @@
-# Documentation
-
 > ⚠️ Notice: the docs are being written and haven't been completed yet, **contribute** to the documentation if you can!
 
 **Welcome to the JSONutils Wiki(or docs)!** This page is a full documentation of all JSONutils functionalities!
