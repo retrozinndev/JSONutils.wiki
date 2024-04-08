@@ -14,7 +14,7 @@ You can learn how the Library works in the [Classes Table](#Class-Table) and sel
 
 | Class | Description |
 | - | - |
-| [JSON](Documentation.md#JSON) | Contains all basic functions to manipulate a JSON file |
-| [JSONBuilder](Documentation.md#JSONBuilder) | Used to build JSON files from hashmaps |
-| [JSONReader](Documentation.md#JSONReader) | Has functions to parse formatted(multi-lined) JSON files |
-| [Message](Documentation.md#Message) | Method to send console warnings / errors during library usage |
+| [JSON](Documentation#JSON) | Contains all basic functions to manipulate a JSON file |
+| [JSONBuilder](Documentation#JSONBuilder) | Used to build JSON files from hashmaps |
+| [JSONReader](Documentation#JSONReader) | Has functions to parse formatted(multi-lined) JSON files |
+| [Message](Documentation#Message) | Method to send console warnings / errors during library usage |
