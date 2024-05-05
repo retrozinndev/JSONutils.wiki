@@ -1,1 +1,1 @@
-With :heart: from [@retrozinndev](https://github.com/retrozinndev) and contributors(no contributors at the moment bruh).
+Written with :heart: from [@retrozinndev](https://github.com/retrozinndev) in Brazil! Please [contribute](https://github.com/retrozinndev/JSONutils?tab=readme-ov-file#%EF%B8%8F-contributing) or [support my work](https://github.com/sponsors/retrozinndev) if you can!
